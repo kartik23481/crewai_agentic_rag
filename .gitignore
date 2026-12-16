@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+chroma_db/
+*.py[cod]
+/chroma_db
+/.streamlit
+.env.example
+.vscode
+Gemini.md
+/tests
+requirements-dev.txt

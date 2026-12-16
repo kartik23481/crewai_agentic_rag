@@ -1,0 +1,12 @@
+# Python 3.11 or 3.12 recommended for Streamlit Community Cloud
+streamlit>=1.42,<2
+crewai==1.15.52
+google-genai>=1.30,<3
+chromadb>=1.0,<2
+fastembed>=0.7,<1
+tavily-python>=0.7,<1
+pypdf>=5,<7
+beautifulsoup4>=4.12,<5
+requests>=2.32,<3
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
